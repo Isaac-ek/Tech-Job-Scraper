@@ -1,0 +1,10 @@
+beautifulsoup4
+matplotlib
+pandas
+requests
+seaborn
+fastapi
+uvicorn[standard]
+
+# Optional: for dynamic scraping of JS-heavy sites like Jobberman/LinkedIn
+# playwright
